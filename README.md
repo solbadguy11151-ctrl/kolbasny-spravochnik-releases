@@ -18,4 +18,11 @@
 
 Следующие публичные APK можно устанавливать поверх предыдущих. Если у вас осталась отладочная сборка, Android потребует сначала удалить её из-за другой подписи. При удалении удаляются и локальные данные приложения, включая избранное.
 
-В каждом релизе рядом с APK есть файл `SHA256SUMS`. Он нужен для необязательной проверки целостности скачанного файла.
+## Проверка APK 1.0.9
+
+- SHA‑256 файла `KolbasnySpravochnik-v1.0.9.apk` совпадает с контрольной суммой в [SHA256SUMS](https://github.com/solbadguy11151-ctrl/kolbasny-spravochnik-releases/releases/download/v1.0.9/SHA256SUMS).
+- [Отчёт VirusTotal](https://www.virustotal.com/gui/file/70a7625e9d3e68ff5a7efbb43e7253ba73ccd4ab35a00f87fc5941be1e95e20e) показал 0 срабатываний из 66 на 29 ноября 2026 года.
+
+```text
+70a7625e9d3e68ff5a7efbb43e7253ba73ccd4ab35a00f87fc5941be1e95e20e  KolbasnySpravochnik-v1.0.9.apk
+```
